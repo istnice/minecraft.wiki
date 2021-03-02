@@ -14,6 +14,14 @@ Bereich ist relativ zur spielerposition beim kopieren, aber NICHT zur Blickricht
 * `//copy` speichert aktuelle auswahl in Zwischenablage
 * `//paste` fügt aktuelle Zwischenablage ein (`//paste -a` fügt air nicht mit ein, sodass keine box ausgeschnitten wird)
 
+Neben einfachem copy/pasten kann auch das laden direkt aus dateien oder speichern in dateien (namen) hilfreich sein (zb um mehrere objekte parat zu haben oder um zwischen welten zu kopieren oder nen backup zu machen)..
+* `//schem load [NAME]` lädt eine vorher gespeichertes objekt in Zwischenablage
+* `//schem save [NAME]` speichert aktuelle Zwischenablage (nicht auswahl) als Objekt (also erst noch `//copy` machen)
+* `//schem list` listet alle zur Zeit gespeicherten Objekte auf
+
+In manchen situationen auch praktisch einfach mit rechtsklick pasten zu können (zB laternen/bäume usw..)
+* `//br clipboard` TODO: parameter, dass immer auf boden (bei ausführung drauf achten wo man steht)
+
 ### Fußweg
 
 `//br set sphere 1 light_blue_wool`  macht das werkzeug in der hand zum wolle pinsel
