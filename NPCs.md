@@ -20,6 +20,8 @@ Diese Seite beschreibt wie man die allgemeinen NPCs auf dem Server managed. Allg
 
 ### Tier
 
+Ein Npc-Tier ist eig. mehr oder weniger ein normaler vanilla mob, mit dem Unterschied, dass es nach dem Tod automatisch respawnt. Der Respawnpunkt wird automatisch beim erstellen durch `/npctier neu` gesetzt. Wenn man sie nicht weiter anpasst, laufen die Tiere in einem Radius von 30 Blöcken (5 vertikal) um ihren spawn frei herum.
+
 ## Spezial NPCs
 * Bettler
 * Rezeptionist
