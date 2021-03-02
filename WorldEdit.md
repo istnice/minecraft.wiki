@@ -24,6 +24,6 @@ In manchen situationen auch praktisch einfach mit rechtsklick pasten zu können 
 
 ### Fußweg
 
-`//br set sphere 1 light_blue_wool`  macht das werkzeug in der hand zum wolle pinsel
-`//mask <air` legt fest, dass der pinsel nur die oberste schicht blöcke anpasst
-`/fussweg` shortcut um die wolle durch random gehwegpattern zu ersetzen (in 30 block radius)
+* `//br set sphere 1 light_blue_wool`  macht das werkzeug in der hand zum wolle pinsel
+* `//mask <air` legt fest, dass der pinsel nur die oberste schicht blöcke anpasst
+* `/fussweg` shortcut um die wolle durch random gehwegpattern zu ersetzen (in 30 block radius)
