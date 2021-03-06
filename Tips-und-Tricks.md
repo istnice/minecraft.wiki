@@ -10,3 +10,7 @@ Ein paar praktische Items und Befehle die den Workflow verbessern können:
 * **Kompass* Nimmt man ihn im creative in die Hand kann man mit Rechts- btw. Linksklick zum Ziel bzw. hindurch porten.
 * **POIs** der `/poi` Befehl kann benutzt werden um Kartenmakierungen zu setzen und zu ihenen zu springen (shortcut zum porten `/tpoi [name]`)
 * Zu Spieler porten: `/menu` -> tp -> name. portet einen direkt zu spielerX.. (war zum testen, vermutlich ist `/tp MEINNAME ZIELNAME` einfacher)
+
+## Admin
+* **Geld** und **Ruf** können mit den selbsterklärenden `/geld` und `/ruf` Befehlen für sich oder andere angepasst werden
+* **Gamemode** kann mit `/gm` blitzschnell zwischen Adventure und Creative gewechselt werden
