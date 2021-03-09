@@ -3,3 +3,6 @@ Wir haben ein Ressource pack auf dem Server installiert, die Idee ist dabei opti
 ### Sounds
 
 ### Texturen
+
+### Blöcke
+vlt. praktisches beispiel: https://www.planetminecraft.com/texture-pack/visual-note-blocks-model-800-custom-blocks-with-blockstates/
