@@ -2,5 +2,5 @@ Spieler sollen nur (oder vorallem) in Kontakt mit custom Items kommen, der Vorte
 
 
 | ID | Name | Preis | Material | Tooltip | 
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | i_apfel | Apfel | 2 | apple |  |
