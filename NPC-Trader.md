@@ -1,18 +1,17 @@
 > needs update
 
-Die Trader stehen auf dem Markt und funktionieren schon prinzipiell. Ein klick auf ein Item in seinem Inventar kauft das Item, wenn genug geld, ein klick ins eigene verkauft, wenn Händler es will.
+Die Trader stehen auf dem Markt und funktionieren schon prinzipiell. Ein klick auf ein Item in seinem Inventar kauft das Item, wenn genug geld, ein klick ins eigene verkauft, wenn Händler es will. Dieser Artikel bezieht sich nur auf händlerspezifische Funktionen. Allgemeine NPC Einstellungen wie Skins, Animationen etc. finden sich auf der algemeinen NPC Seite/Video.
+
 
 Neuen Trader erstellen:
-- /npctrader create [NAME]
-- skin aendern online: /npc --url [TEXTURURL]
-- skin aendern server: /loadskin [SKINNAME]
+- `/npctrader create [NAME]`
 
 Ruf Vorraussetzung:
-- /npc sel
-- /npctrader ruf [GILDE] [RUF]  zB /npctrader ruf soldaten 50
+- NPC auswählen `/npc sel`
+- `/npctrader ruf [GILDE] [RUF]`  zB /npctrader ruf soldaten 50
 
 Angebote hinzufügen:
-- Npc auswählen: /npc select
+- Npc auswählen: `/npc select
 - Item in die Hand nehmen
 - Verkauf hinzufügen : /npctrader add [PREIS]  (preis als zahl ohne einheit)
 - Einkauf hinzufügen: /npctrader buy [PREIS]
