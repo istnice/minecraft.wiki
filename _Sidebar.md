@@ -3,3 +3,5 @@
   * [Chatter](NPCChatter)
   * [Quester](npcquester)
   * [Trader](npctrader)
+
+* [Credits](credits)
