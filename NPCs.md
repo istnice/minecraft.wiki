@@ -19,6 +19,7 @@ Die Nameplates (bzw. Hologramme) also die Namensanzeige über den NPCs ist per d
 ## Eigene NPCs
 
 ### Chatter
+Die Chatter sind sehr einfach zu erstellen/bedienen und können benutzt werden um schnell etwas fluff in die welt zu bringen.. Um irgendwo einen Chatter hinzustellen, der sonst nichts kann einfach: /npcchatter create [Name] und dann mit /npcchatter add [Nachricht] hinzufügen was er bei Rechtsklick sagen soll. Spieler in der Nähe können es ebenfalls lesen (5 block).
 
 ### Dialog
 
