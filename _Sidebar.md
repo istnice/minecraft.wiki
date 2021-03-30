@@ -1,5 +1,5 @@
-* Home
-* NPCs
-  * Chatter
-  * Quester
-  * Trader
+* [Home]
+* [NPCs]
+  * [Chatter](NPCChatter)
+  * [Quester](npcquester)
+  * [Trader](npctrader)
