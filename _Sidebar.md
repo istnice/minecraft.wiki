@@ -1,5 +1,5 @@
 - NPCs
 
--- Chatter
+- - Chatter
 ** Quester
 ** Trader
