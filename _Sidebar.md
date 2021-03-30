@@ -9,4 +9,6 @@
   * [Chatter](NPCChatter)
   * [Quester](npcquester)
   * [Trader](npctrader)
+* [Gilden](gilden)
+* [Items](items)
 * [Credits](credits)
